@@ -85,16 +85,14 @@ export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
                           ],
                "method":  [
                               "HOW WE LEARN",
-                              "Listen. Look. Repeat. Use it in real life.",
-                              "Learn Vietnamese in context with visual materials, slides, vocabulary cards and interactive practice. I model pronunciation, help you build sentences, give gentle corrections and plan your next step with you.",
-                              "Start with your goal",
-                              "Tell me where you want Vietnamese to help: daily life, family, friendships, travel or work.",
-                              "Listen and look",
-                              "Use pictures, slides and clear examples to understand new words and how people use them.",
-                              "Repeat and practise",
-                              "Work on sounds, tones, words and sentences together. We use cards, games, exercises and role-play.",
-                              "Use it and review",
-                              "Try Vietnamese in a real-life conversation, get feedback and choose what to practise next."
+                              "Three key pillars to master Vietnamese faster.",
+                              "To become a successful Vietnamese learner quickly, you need three key things: an excellent teacher, strong self-study habits, and a real environment to practise. When you learn with me, you have all three:",
+                              "An excellent teacher",
+                              "I care about your personal learning goals, teach at your pace, and always support and encourage you.",
+                              "Systematic self-study",
+                              "You get access to our LMS website to listen, study, and complete structured homework at home step by step.",
+                              "A real practice environment",
+                              "You’re matched with a local Vietnamese buddy to practise speaking with every week—for free."
                           ],
                "benefits":  [
                                 "WHAT YOU CAN GAIN",
@@ -270,16 +268,14 @@ export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
                           ],
                "method":  [
                               "学习方式",
-                              "从你的目标开始，清晰讲解，主动练习，获得反馈。",
-                              "在语境中学习，大声尝试，并根据反馈决定下一步练什么。",
-                              "从目标开始",
-                              "告诉我你希望越南语帮助你做什么：日常生活、家庭、交友、旅行或工作。",
-                              "结合语境学习",
-                              "用图片和实例理解词语及其真实用法。",
-                              "开口练习",
-                              "通过卡片、游戏、练习和情景对话，在轻松的环境中尝试。",
-                              "复习并继续",
-                              "看看哪些地方正在进步，再选择一个实用的下一步。"
+                              "快速掌握越南语的三大关键要素。",
+                              "想要快速成为一名成功的越南语学习者，需要三个关键要素：优秀的老师、良好的自学能力，以及真实的练习环境。和我一起学习，你将同时拥有这三点：",
+                              "优秀的老师",
+                              "关注你的学习目标，按你的节奏教学，并在每一步始终给予支持和鼓励。",
+                              "系统的自主学习",
+                              "提供专属 LMS 学习网站，方便你在家按系统听力、复习课程并完成练习作业。",
+                              "真实的练习环境",
+                              "每周为你免费安排当地母语伙伴（Buddy）一起开口练习，把所学真正用到生活中。"
                           ],
                "benefits":  [
                                 "你可以逐步练习",
@@ -455,16 +451,14 @@ export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
                           ],
                "method":  [
                               "学び方",
-                              "目標を決め、わかりやすく学び、実践し、役立つフィードバックを得ます。",
-                              "文脈の中で学び、声に出して試し、次の練習をフィードバックから決めます。",
-                              "目標から始める",
-                              "日常、家族、友人、旅行、仕事など、ベトナム語を使いたい場面を教えてください。",
-                              "文脈で学ぶ",
-                              "画像や例を使い、言葉の意味と実際の使い方を理解します。",
-                              "声に出して練習",
-                              "カード、ゲーム、練習問題、ロールプレイで安心して試します。",
-                              "振り返って次へ",
-                              "上達した点を確認し、実践的な次のステップを選びます。"
+                              "ベトナム語を早く身につけるための3つの重要な柱。",
+                              "ベトナム語を早く上達させるには、「優れた先生」「しっかりした自習力」「実践できる環境」という3つの要素が欠かせません。私と学ぶと、そのすべてが揃います。",
+                              "寄り添う優れた先生",
+                              "あなたの学習目標を大切にし、自分のペースに合わせて教え、いつでもサポートと励ましを届けます。",
+                              "体系的な自習環境",
+                              "専用のLMSウェブサイトで、自宅でも音声を聴き、復習し、体系的に課題に取り組めます。",
+                              "実践的な練習環境",
+                              "毎週無料で現地のベトナム人バディと会話練習ができ、学んだ表現を自然なやり取りにつなげられます。"
                           ],
                "benefits":  [
                                 "目指せること",
@@ -640,16 +634,14 @@ export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
                           ],
                "method":  [
                               "COMMENT APPRENDRE",
-                              "Votre objectif. Des explications claires. De la pratique. Des retours utiles.",
-                              "Apprenez en contexte, essayez à voix haute et choisissez la suite grâce aux retours.",
-                              "Partir de votre objectif",
-                              "Dites-moi où le vietnamien vous serait utile : quotidien, famille, amitiés, voyage ou travail.",
-                              "Apprendre en contexte",
-                              "Des images et des exemples aident à comprendre les mots et leur usage réel.",
-                              "Pratiquer à voix haute",
-                              "Essayez cartes, jeux, exercices et mises en situation dans un cadre bienveillant.",
-                              "Faire le point et continuer",
-                              "Repérez vos progrès et choisissez une prochaine étape concrète."
+                              "Trois piliers essentiels pour maîtriser le vietnamien plus vite.",
+                              "Pour devenir rapidement un apprenant performant, trois éléments clés sont indispensables : un excellent professeur, une bonne autonomie d’étude et un véritable environnement de pratique. En apprenant avec moi, vous disposez des trois :",
+                              "Un professeur attentif et engagé",
+                              "Je tiens compte de vos objectifs, j’enseigne à votre rythme et je vous accompagne avec un soutien et des encouragements constants.",
+                              "Un apprentissage autonome structuré",
+                              "Vous accédez à notre plateforme LMS pour écouter, réviser et faire vos exercices à la maison de manière méthodique.",
+                              "Un véritable environnement de pratique",
+                              "Vous pratiquez chaque semaine gratuitement avec un buddy local pour transformer vos acquis en conversations réelles."
                           ],
                "benefits":  [
                                 "CE QUE VOUS POUVEZ DÉVELOPPER",
@@ -825,16 +817,14 @@ export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
                           ],
                "method":  [
                               "학습 방법",
-                              "목표 설정, 명확한 설명, 적극적인 연습, 도움이 되는 피드백.",
-                              "맥락 속에서 배우고 소리 내어 연습한 뒤 피드백을 바탕으로 다음 단계를 정합니다.",
-                              "목표부터 시작",
-                              "일상, 가족, 친구, 여행, 직장 등 베트남어를 어디에 쓰고 싶은지 알려주세요.",
-                              "맥락 속에서 배우기",
-                              "이미지와 예시로 단어와 실제 쓰임을 이해합니다.",
-                              "소리 내어 연습하기",
-                              "카드, 게임, 연습 문제, 역할극으로 편안하게 연습합니다.",
-                              "복습하고 이어가기",
-                              "나아진 점을 확인하고 실용적인 다음 단계를 선택합니다."
+                              "베트남어를 빠르게 익히는 세 가지 핵심 요소.",
+                              "베트남어를 빠르고 효과적으로 익히려면 훌륭한 선생님, 탄탄한 자기주도 학습, 그리고 실전 연습 환경이라는 세 가지 핵심 요소가 필요합니다. 저와 함께하면 이 세 가지를 모두 갖추게 됩니다:",
+                              "훌륭한 전담 선생님",
+                              "여러분의 학습 목표를 세심히 살피고, 각자의 속도에 맞춰 가르치며, 늘 든든하게 응원하고 지원합니다.",
+                              "체계적인 자기주도 학습",
+                              "전용 LMS 웹사이트를 통해 집에서도 체계적으로 듣고, 복습하고, 과제를 풀며 공부할 수 있습니다.",
+                              "실전 연습 환경",
+                              "매주 현지인 버디(Local Buddy)와 무료로 대화 연습을 하며 배운 내용을 자연스럽게 써 볼 수 있습니다."
                           ],
                "benefits":  [
                                 "함께 만들어 갈 수 있는 변화",
@@ -1010,16 +1000,14 @@ export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
                           ],
                "method":  [
                               "КАК МЫ УЧИМСЯ",
-                              "Ваша цель. Понятные объяснения. Практика. Полезная обратная связь.",
-                              "Учитесь в контексте, пробуйте говорить вслух и выбирайте следующий шаг по обратной связи.",
-                              "Начинаем с цели",
-                              "Расскажите, где вам пригодится вьетнамский: в быту, семье, дружбе, путешествиях или работе.",
-                              "Учимся в контексте",
-                              "Изображения и примеры помогают понять слова и их употребление.",
-                              "Практикуемся вслух",
-                              "Карточки, игры, упражнения и ролевые ситуации помогают пробовать язык спокойно.",
-                              "Подводим итог и продолжаем",
-                              "Замечаем прогресс и выбираем следующий практический шаг."
+                              "Три ключевых фактора для быстрого освоения вьетнамского.",
+                              "Чтобы быстро заговорить по-вьетнамски уверенно, нужны три главные составляющие: отличный преподаватель, системная самостоятельная работа и живая среда для практики. Занимаясь со мной, вы получаете все три:",
+                              "Отличный преподаватель",
+                              "Я ориентируюсь на ваши учебные цели, веду уроки в вашем темпе и всегда поддерживаю и мотивирую вас.",
+                              "Системное самообучение",
+                              "У вас есть доступ к платформе LMS, чтобы дома последовательно слушать материалы, повторять уроки и выполнять задания.",
+                              "Живая среда для практики",
+                              "Каждую неделю вы можете бесплатно практиковаться с местным языковым бадди (local buddy), превращая знания в живую речь."
                           ],
                "benefits":  [
                                 "К ЧЕМУ МОЖНО ИДТИ",
@@ -1195,16 +1183,14 @@ export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
                           ],
                "method":  [
                               "SO LERNEN WIR",
-                              "Ihr Ziel. Klare Erklärungen. Aktives Üben. Hilfreiches Feedback.",
-                              "Im Kontext lernen, laut ausprobieren und mit Feedback den nächsten Schritt wählen.",
-                              "Mit Ihrem Ziel beginnen",
-                              "Erzählen Sie, wobei Vietnamesisch helfen soll: Alltag, Familie, Freundschaften, Reisen oder Beruf.",
-                              "Im Kontext lernen",
-                              "Bilder und Beispiele erklären Wörter und ihren Gebrauch im Alltag.",
-                              "Laut üben",
-                              "Karten, Spiele, Übungen und Rollenspiele bieten einen geschützten Übungsraum.",
-                              "Rückblick und nächster Schritt",
-                              "Erkennen Sie Fortschritte und wählen Sie eine praktische nächste Aufgabe."
+                              "Drei Schlüsselfaktoren, um schneller fließend Vietnamesisch zu lernen.",
+                              "Wer schnell erfolgreich Vietnamesisch lernen möchte, braucht drei zentrale Dinge: eine hervorragende Lehrkraft, gutes selbstständiges Lernen und eine echte Übungsumgebung. Wenn Sie mit mir lernen, bekommen Sie alles drei:",
+                              "Eine engagierte Lehrkraft",
+                              "Ich richte mich nach Ihren Lernzielen, unterrichte in Ihrem Tempo und unterstütze und ermutige Sie jederzeit.",
+                              "Systematisches Selbststudium",
+                              "Sie erhalten Zugang zu unserer LMS-Website, um zu Hause strukturiert zu hören, zu lernen und Übungen zu bearbeiten.",
+                              "Eine echte Übungsumgebung",
+                              "Sie üben jede Woche kostenlos mit einem lokalen Vietnamese-Buddy, damit das Gelernte im Alltag lebendig wird."
                           ],
                "benefits":  [
                                 "WORAUF SIE HINARBEITEN KÖNNEN",
