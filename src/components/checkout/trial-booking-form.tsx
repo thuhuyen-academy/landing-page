@@ -1,12 +1,7 @@
-// Biểu mẫu đăng ký học thử 1 giờ miễn phí tích hợp Auth0 (tự động điền tên & email khi học viên đăng nhập Google)
+// Biểu mẫu đăng ký học thử 1 giờ miễn phí
 "use client";
 
-import { useEffect, useState } from "react";
-import { useUser } from "@auth0/nextjs-auth0/client";
-import {
-  AUTH_UI_COPY,
-  UserAuthButton,
-} from "@/components/layout/user-auth-button";
+import { useState } from "react";
 import {
   CONTACT_FORM_COPY,
   PAGE_COPY,
@@ -36,12 +31,10 @@ interface TrialBookingFormProps {
 }
 
 export function TrialBookingForm({ language }: TrialBookingFormProps) {
-  const { user } = useUser();
   const x = PAGE_COPY[language] || PAGE_COPY.en;
   const r = x.register;
   const cfCopy = CONTACT_FORM_COPY[language] || CONTACT_FORM_COPY.en;
   const sc = SUBMIT_COPY[language] || SUBMIT_COPY.en;
-  const authCopy = AUTH_UI_COPY[language] || AUTH_UI_COPY.en;
   const levels = getCourseLevels(language);
 
   const [nameValue, setNameValue] = useState("");
@@ -51,19 +44,6 @@ export function TrialBookingForm({ language }: TrialBookingFormProps) {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [statusText, setStatusText] = useState("");
   const [statusOk, setStatusOk] = useState(false);
-
-  // Tự động điền Họ tên và Email từ tài khoản Google (Auth0) khi học viên đã đăng nhập
-  useEffect(() => {
-    if (user) {
-      if (user.name && !nameValue) {
-        setNameValue(user.name);
-      }
-      if (user.email && !contactValue) {
-        setContactMethod("Email");
-        setContactValue(user.email);
-      }
-    }
-  }, [user, nameValue, contactValue]);
 
   const activeMethodTuple =
     cfCopy.methods[contactMethod] || cfCopy.methods.WhatsApp;
@@ -103,11 +83,9 @@ export function TrialBookingForm({ language }: TrialBookingFormProps) {
       setStatusOk(true);
       setStatusText(sc.ok);
       form.reset();
-      if (!user) {
-        setNameValue("");
-        setContactMethod("WhatsApp");
-        setContactValue("");
-      }
+      setNameValue("");
+      setContactMethod("WhatsApp");
+      setContactValue("");
     } catch {
       setStatusOk(false);
       setStatusText(sc.err);
@@ -123,11 +101,6 @@ export function TrialBookingForm({ language }: TrialBookingFormProps) {
     <form className="card" id="booking" onSubmit={handleSubmit}>
       <h3>{r[3]}</h3>
       <p>{r[4]}</p>
-
-      <div className="auth-form-banner">
-        {!user && <span className="auth-form-hint">{authCopy.quickFillHint}</span>}
-        <UserAuthButton language={language} returnTo="/#register" />
-      </div>
 
       <div className="fields">
         <div className="field">

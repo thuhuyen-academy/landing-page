@@ -1,7 +1,6 @@
-// Thanh điều hướng phía trên kèm bộ chọn 7 ngôn ngữ, nút Đăng nhập Google (Auth0) và nút đặt lịch học thử
+// Thanh điều hướng phía trên kèm bộ chọn 7 ngôn ngữ và nút đặt lịch học thử
 "use client";
 
-import { UserAuthButton } from "@/components/layout/user-auth-button";
 import { LANGUAGE_NAMES, PAGE_COPY } from "@/lib/i18n/translations";
 import type { LanguageCode } from "@/types";
 
@@ -56,7 +55,6 @@ export function StoreHeader({
               </option>
             ))}
           </select>
-          <UserAuthButton language={language} returnTo="/#register" />
           <a className="btn btn-yellow nav-cta" href="#register">
             {x.nav[4]}
           </a>
