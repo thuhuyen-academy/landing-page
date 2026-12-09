@@ -661,6 +661,199 @@ summary:focus-visible {
   font-size: 0.8rem;
 }
 
+.format-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.format-card h3 {
+  min-height: 0;
+  margin: 2px 0 0;
+  color: var(--navy);
+}
+
+.format-desc {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.fees-callout {
+  margin-top: 20px;
+  padding: 24px 28px;
+  border: 1px solid #e6cb6e;
+  border-left: 6px solid var(--yellow);
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fffdf4 0%, #fff7db 100%);
+  box-shadow: 0 10px 26px rgba(23, 58, 112, 0.05);
+}
+
+.fees-callout-summary {
+  margin: 0 0 8px;
+  color: var(--ink);
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.fees-callout-title {
+  font: 600 clamp(1.75rem, 3vw, 2.35rem) / 1.15 var(--serif);
+  color: var(--navy);
+  margin: 0;
+}
+
+.fees-callout-actions {
+  margin-top: 18px;
+}
+
+.free-pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--navy);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+}
+
+.sample-lesson .head {
+  margin-bottom: 30px;
+}
+
+.dark .sample-lesson-eyebrow {
+  color: var(--yellow);
+}
+
+.sample-video-wrap {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.sample-video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: #0d2142;
+  box-shadow: 0 22px 48px rgba(7, 20, 44, 0.38);
+}
+
+.sample-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.sample-youtube-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  color: #d7e2ee;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.sample-youtube-link:hover {
+  color: var(--yellow);
+}
+
+.materials-spotlight {
+  margin-top: 28px;
+  padding: 30px;
+  border-radius: 18px;
+  background: var(--navy);
+  color: #fff;
+  display: grid;
+  grid-template-columns: 1.02fr 1fr;
+  gap: 34px;
+  align-items: start;
+  box-shadow: var(--shadow);
+}
+
+.materials-video-col h3 {
+  margin: 0 0 14px;
+  font: 700 1.35rem / 1.25 var(--sans);
+  color: #fff;
+}
+
+.materials-video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(242, 201, 76, 0.55);
+  background: #0d2142;
+}
+
+.materials-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.materials-video-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.materials-video-links a,
+.materials-highlight a {
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.materials-video-links a:hover,
+.materials-highlight a:hover {
+  color: var(--yellow);
+}
+
+.materials-highlights {
+  display: flex;
+  flex-direction: column;
+}
+
+.materials-highlight {
+  padding: 18px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.materials-highlight:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.materials-highlight h4 {
+  margin: 0 0 8px;
+  color: var(--yellow);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.materials-highlight p {
+  margin: 0 0 10px;
+  color: #d7e2ee;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
 .faq-grid {
   display: grid;
   grid-template-columns: 0.65fr 1.35fr;
@@ -1334,6 +1527,11 @@ summary:focus-visible {
   .learner-photo-grid {
     grid-template-columns: 1fr 1fr;
   }
+  .materials-spotlight {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px 20px;
+  }
 }
 
 @media (max-width: 680px) {
@@ -1501,6 +1699,12 @@ summary:focus-visible {
   }
   .support .actions .btn {
     flex: 1;
+  }
+  .fees-callout {
+    padding: 20px 18px;
+  }
+  .fees-callout-actions .btn {
+    width: 100%;
   }
   .course-culture img {
     height: 250px;

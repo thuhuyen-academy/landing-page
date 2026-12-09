@@ -1,4 +1,4 @@
-// Phần 10: Biểu mẫu đăng ký học thử miễn phí và 6 kênh liên hệ trực tiếp (#register)
+// Phần 11: Biểu mẫu đăng ký học thử miễn phí và 6 kênh liên hệ trực tiếp (#register)
 import { ContactChannelsPanel } from "@/components/checkout/contact-channels";
 import { TrialBookingForm } from "@/components/checkout/trial-booking-form";
 import { PAGE_COPY } from "@/lib/i18n/translations";
@@ -16,7 +16,7 @@ export function RegisterSection({ language }: RegisterSectionProps) {
     <section className="section dark final" id="register">
       <div className="wrap">
         <div className="final-head">
-          <span className="step-number">10</span>
+          <span className="step-number">11</span>
           <div className="eyebrow">{r[0]}</div>
           <h2>{r[1]}</h2>
           <p>{r[2]}</p>

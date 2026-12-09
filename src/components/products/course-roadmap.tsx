@@ -1,6 +1,10 @@
 // Component hiển thị lộ trình 6 cấp độ tiếng Việt V1–V6 và tài liệu PDF 16 trang (Section 04)
 import { siteConfig } from "@/config/site";
-import { PAGE_COPY, PROOF_COPY } from "@/lib/i18n/translations";
+import {
+  COURSE_MATERIALS_COPY,
+  PAGE_COPY,
+  PROOF_COPY,
+} from "@/lib/i18n/translations";
 import { getCoursePhases } from "@/services/course.service";
 import type { LanguageCode } from "@/types";
 
@@ -12,7 +16,13 @@ export function CourseRoadmapSection({ language }: CourseRoadmapSectionProps) {
   const x = PAGE_COPY[language] || PAGE_COPY.en;
   const c = x.course;
   const proof = PROOF_COPY[language] || PROOF_COPY.en;
+  const materials = COURSE_MATERIALS_COPY[language] || COURSE_MATERIALS_COPY.en;
   const phases = getCoursePhases(language);
+  const highlightUrls = [
+    siteConfig.links.baoChinhPhuArticleUrl,
+    siteConfig.links.fahasaBookUrl,
+    siteConfig.links.danSinhArticleUrl,
+  ] as const;
 
   return (
     <section className="section" id="course">
@@ -75,6 +85,54 @@ export function CourseRoadmapSection({ language }: CourseRoadmapSectionProps) {
           <a className="btn btn-outline" href="#register">
             {x.hero[3]}
           </a>
+        </div>
+
+        <div className="materials-spotlight">
+          <div className="materials-video-col">
+            <h3>{materials.videoHeading}</h3>
+            <div className="materials-video-frame">
+              <iframe
+                src={siteConfig.links.materialsLaunchEmbedUrl}
+                title={materials.iframeTitle}
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+                loading="lazy"
+              />
+            </div>
+            <div className="materials-video-links">
+              <a
+                href={siteConfig.links.materialsLaunchWatchUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {materials.watchOnYoutube}
+              </a>
+              <a
+                href={siteConfig.links.lmsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {materials.selfStudyLink}
+              </a>
+            </div>
+          </div>
+
+          <div className="materials-highlights">
+            {materials.highlights.map((item, idx) => (
+              <article className="materials-highlight" key={item.title}>
+                <h4>{item.title}</h4>
+                <p>{item.description}</p>
+                <a
+                  href={highlightUrls[idx]}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {item.linkLabel}
+                </a>
+              </article>
+            ))}
+          </div>
         </div>
 
         <p className="note">{c[24]}</p>

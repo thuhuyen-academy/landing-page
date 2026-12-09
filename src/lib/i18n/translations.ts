@@ -1,10 +1,13 @@
 // Bộ từ điển đa ngôn ngữ (7 thứ tiếng: Anh, Trung, Nhật, Pháp, Hàn, Nga, Đức) cho Landing Page Vietnamese with Huyền Hannah
 import type {
   ContactFormCopyItem,
+  CourseMaterialsCopy,
   LanguageCode,
   LocalePageCopy,
   ProficiencyLevelCode,
+  SampleLessonCopy,
   SubmitCopyItem,
+  TuitionInquiryCopy,
 } from "@/types";
 export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
     "en":  {
@@ -127,13 +130,13 @@ export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
                "tuition":  [
                                "LESSON OPTIONS \u0026 TUITION",
                                "Choose how you’d like to learn.",
-                               "Save up to 48% with early-enrolment tuition.",
+                               "Three ways to learn: online, in person in Da Nang, or in a group of four.",
                                "Online · one-to-one",
                                "In person in Da Nang · one-to-one",
                                "Small group · up to 4 learners",
-                               "per hour",
-                               "per person / hour",
-                               "Early-enrolment rates are shown alongside regular rates. Ask Huyền Hannah to confirm availability and your total study hours before enrolling.",
+                               "",
+                               "",
+                               "Ask Huyền Hannah for current tuition details, availability, and a recommended study-hour plan.",
                                "Confirm lesson times and total hours with Huyền Hannah before transferring payment."
                            ],
                "faq":  [
@@ -310,13 +313,13 @@ export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
                "tuition":  [
                                "课程形式与学费",
                                "选择适合你生活的学习方式。",
-                               "早报名优惠价",
+                               "三种学习方式：线上课程、岘港线下课程或最多 4 人的小班课程。",
                                "线上 · 一对一",
                                "岘港线下 · 一对一",
                                "小班 · 最多 4 人",
-                               "每小时",
-                               "每人 / 每小时",
-                               "页面同时列出早报名优惠价和常规价。报名之前请询问当前名额。",
+                               "",
+                               "",
+                               "请联系 Huyền Hannah 咨询具体学费方案、可预约时间与推荐总课时。",
                                "请先与 Huyền Hannah 确认上课时间和总课时，再转账。"
                            ],
                "faq":  [
@@ -493,13 +496,13 @@ export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
                "tuition":  [
                                "レッスン形式と受講料",
                                "生活に合う形式をお選びください。",
-                               "早期申込料金",
+                               "学び方は3通り：オンライン、ダナンでの対面、または最大4名の少人数グループ。",
                                "オンライン · マンツーマン",
                                "ダナン対面 · マンツーマン",
                                "少人数 · 最大4名",
-                               "1時間あたり",
-                               "1名 / 1時間あたり",
-                               "早期申込料金と通常料金を併記しています。申込前に空き状況をご確認ください。",
+                               "",
+                               "",
+                               "受講料の詳細、空き状況、おすすめの総学習時間については Huyền Hannah までお問い合わせください。",
                                "振込前にレッスン日時・時間数・合計金額をHuyền Hannahと確認してください。"
                            ],
                "faq":  [
@@ -676,13 +679,13 @@ export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
                "tuition":  [
                                "FORMULES ET TARIFS",
                                "Choisissez la formule adaptée à votre vie.",
-                               "Tarifs de préinscription",
+                               "Trois façons d’apprendre : en ligne, en présentiel à Da Nang ou en groupe de quatre.",
                                "En ligne · individuel",
                                "En présentiel à Da Nang · individuel",
                                "Petit groupe · jusqu’à 4 personnes",
-                               "par heure",
-                               "par personne / heure",
-                               "Les tarifs de préinscription sont affichés avec les tarifs habituels. Demandez les disponibilités avant l’inscription.",
+                               "",
+                               "",
+                               "Contactez Huyền Hannah pour connaître les tarifs actuels, les disponibilités et le nombre d’heures adapté à vos objectifs.",
                                "Confirmez les horaires, le nombre d’heures et le montant total avec Huyền Hannah avant le virement."
                            ],
                "faq":  [
@@ -859,13 +862,13 @@ export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
                "tuition":  [
                                "수업 방식과 수강료",
                                "생활에 맞는 방식을 선택하세요.",
-                               "조기 등록 요금",
+                               "세 가지 학습 방식: 온라인, 다낭 대면 수업 또는 최대 4명 소그룹 수업.",
                                "온라인 · 1:1",
                                "다낭 대면 · 1:1",
                                "소그룹 · 최대 4명",
-                               "시간당",
-                               "1인 / 시간당",
-                               "조기 등록 요금과 일반 요금을 함께 표시했습니다. 등록 전에 현재 수강 가능 여부를 확인하세요.",
+                               "",
+                               "",
+                               "수강료 안내, 현재 수업 가능 일정 및 추천 총 학습 시간은 Huyền Hannah에게 문의해 주세요.",
                                "송금 전에 수업 시간, 총 수업 시간, 총액을 Huyền Hannah와 확인하세요."
                            ],
                "faq":  [
@@ -1042,13 +1045,13 @@ export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
                "tuition":  [
                                "ФОРМАТЫ И СТОИМОСТЬ",
                                "Выберите удобный формат.",
-                               "Стоимость при ранней записи",
+                               "Три формата обучения: онлайн, очно в Дананге или в мини-группе до четырёх человек.",
                                "Онлайн · индивидуально",
                                "Очно в Дананге · индивидуально",
                                "Мини-группа · до 4 человек",
-                               "за час",
-                               "за человека / час",
-                               "Показаны цены при ранней записи и обычные цены. Перед записью уточните наличие мест.",
+                               "",
+                               "",
+                               "Уточните актуальную стоимость, свободные слоты и подходящее количество часов у Huyền Hannah.",
                                "До перевода согласуйте с Huyền Hannah расписание, количество часов и общую сумму."
                            ],
                "faq":  [
@@ -1225,13 +1228,13 @@ export const PAGE_COPY: Record<LanguageCode, LocalePageCopy> = {
                "tuition":  [
                                "UNTERRICHTSFORMATE UND PREISE",
                                "Wählen Sie das passende Format.",
-                               "Frühbucherpreise",
+                               "Drei Wege zu lernen: online, vor Ort in Da Nang oder in einer Gruppe mit bis zu vier Personen.",
                                "Online · Einzelunterricht",
                                "Vor Ort in Da Nang · Einzelunterricht",
                                "Kleingruppe · bis zu 4 Personen",
-                               "pro Stunde",
-                               "pro Person / Stunde",
-                               "Frühbucherpreise stehen neben den regulären Preisen. Fragen Sie vor der Anmeldung nach der aktuellen Verfügbarkeit.",
+                               "",
+                               "",
+                               "Fragen Sie Huyền Hannah direkt nach aktuellen Preisen, freien Terminen und einem passenden Stundenumfang.",
                                "Klären Sie Termine, Stundenanzahl und Gesamtbetrag mit Huyền Hannah, bevor Sie überweisen."
                            ],
                "faq":  [
@@ -1774,14 +1777,331 @@ export const STATS_COPY: Record<LanguageCode, [string, string, string, string]> 
   de: ["6+ Jahre", "Unterrichtserfahrung", "1.000+", "unterrichtete Lernende"],
 };
 
-export const REGULAR_LABEL_COPY: Record<LanguageCode, string> = {
-  en: "Regular rate",
-  zh: "常规价格",
-  ja: "通常料金",
-  fr: "Tarif habituel",
-  ko: "일반 요금",
-  ru: "Обычная цена",
-  de: "Regulärer Preis",
+export const TUITION_INQUIRY_COPY: Record<LanguageCode, TuitionInquiryCopy> = {
+  en: {
+    summary:
+      "Three ways to learn: online, in person in Da Nang, or in a group of four.",
+    feesLabel: "Fees: Contact us",
+    bookTrial: "Book a trial lesson",
+    freeTag: "FREE",
+    messageMessenger: "Message on Messenger",
+    optionDescriptions: [
+      "Flexible one-to-one lessons online from anywhere in the world.",
+      "Meet face-to-face in Da Nang with scheduling tailored to your routine.",
+      "Learn together in a supportive small group of up to four learners.",
+    ],
+  },
+  zh: {
+    summary: "三种学习方式：线上课程、岘港线下课程或最多 4 人的小班课程。",
+    feesLabel: "学费：请联系咨询",
+    bookTrial: "预约试听课",
+    freeTag: "免费",
+    messageMessenger: "在 Messenger 联系",
+    optionDescriptions: [
+      "无论身在何处，都可灵活安排一对一线上课程。",
+      "在岘港面对面一对一学习，时间配合你的日常安排。",
+      "最多 4 人的小班互动学习，轻松一起练习开口。",
+    ],
+  },
+  ja: {
+    summary:
+      "学び方は3通り：オンライン、ダナンでの対面、または最大4名のグループ。",
+    feesLabel: "受講料：お問い合わせください",
+    bookTrial: "体験レッスンを予約",
+    freeTag: "無料",
+    messageMessenger: "Messengerで相談する",
+    optionDescriptions: [
+      "世界中どこからでも柔軟に受けられるオンラインマンツーマン。",
+      "ダナンでの対面マンツーマン。生活リズムに合わせて調整できます。",
+      "最大4名の少人数グループで、楽しく会話力を伸ばせます。",
+    ],
+  },
+  fr: {
+    summary:
+      "Trois façons d’apprendre : en ligne, en présentiel à Da Nang ou en groupe de quatre.",
+    feesLabel: "Tarifs : Nous contacter",
+    bookTrial: "Réserver un cours d’essai",
+    freeTag: "GRATUIT",
+    messageMessenger: "Écrire sur Messenger",
+    optionDescriptions: [
+      "Cours particuliers en ligne avec horaires flexibles, où que vous soyez.",
+      "Cours particuliers en présentiel à Da Nang, adaptés à votre rythme.",
+      "Séances conviviales en petit groupe de quatre personnes maximum.",
+    ],
+  },
+  ko: {
+    summary:
+      "세 가지 학습 방식: 온라인, 다낭 대면 수업 또는 4인 소그룹 수업.",
+    feesLabel: "수강료: 문의해 주세요",
+    bookTrial: "체험 수업 예약",
+    freeTag: "무료",
+    messageMessenger: "Messenger로 문의하기",
+    optionDescriptions: [
+      "어디서든 일정에 맞춰 유연하게 진행하는 온라인 1:1 수업.",
+      "다낭에서 직접 만나 개인 속도에 맞춰 배우는 대면 1:1 수업.",
+      "최대 4명까지 함께 연습할 수 있는 소그룹 수업.",
+    ],
+  },
+  ru: {
+    summary:
+      "Три формата обучения: онлайн, очно в Дананге или в группе до четырёх человек.",
+    feesLabel: "Стоимость: свяжитесь с нами",
+    bookTrial: "Записаться на пробный урок",
+    freeTag: "БЕСПЛАТНО",
+    messageMessenger: "Написать в Messenger",
+    optionDescriptions: [
+      "Индивидуальные онлайн-занятия по гибкому графику из любой точки мира.",
+      "Личные индивидуальные занятия в Дананге в удобном для вас темпе.",
+      "Дружеские занятия в мини-группе до четырёх учеников.",
+    ],
+  },
+  de: {
+    summary:
+      "Drei Wege zu lernen: online, vor Ort in Da Nang oder in einer Gruppe mit vier Personen.",
+    feesLabel: "Preise: Kontaktieren Sie uns",
+    bookTrial: "Probestunde buchen",
+    freeTag: "GRATIS",
+    messageMessenger: "Auf Messenger schreiben",
+    optionDescriptions: [
+      "Flexibler Einzelunterricht online – weltweit und passend zu Ihrer Zeitzone.",
+      "Persönlicher Einzelunterricht vor Ort in Da Nang in Ihrem eigenen Tempo.",
+      "Gemeinsam lernen in einer kleinen Gruppe mit bis zu vier Teilnehmenden.",
+    ],
+  },
+};
+
+export const SAMPLE_LESSON_COPY: Record<LanguageCode, SampleLessonCopy> = {
+  en: {
+    eyebrow: "TAKE A LOOK BEFORE YOU DECIDE",
+    title: "Watch a sample lesson",
+    watchOnYoutube: "Watch on YouTube ↗",
+    iframeTitle: "Sample Vietnamese lesson with Huyền Hannah",
+  },
+  zh: {
+    eyebrow: "决定前先看看课堂实景",
+    title: "观看试听示范课",
+    watchOnYoutube: "在 YouTube 观看 ↗",
+    iframeTitle: "Huyền Hannah 越南语示范课",
+  },
+  ja: {
+    eyebrow: "申し込む前に授業の雰囲気を見る",
+    title: "サンプルレッスンを見る",
+    watchOnYoutube: "YouTubeで見る ↗",
+    iframeTitle: "Huyền Hannah のベトナム語サンプルレッスン",
+  },
+  fr: {
+    eyebrow: "DÉCOUVREZ UN COURS AVANT DE DÉCIDER",
+    title: "Regarder un extrait de cours",
+    watchOnYoutube: "Regarder sur YouTube ↗",
+    iframeTitle: "Exemple de cours de vietnamien avec Huyền Hannah",
+  },
+  ko: {
+    eyebrow: "결정하기 전에 먼저 수업을 살펴보세요",
+    title: "샘플 수업 보기",
+    watchOnYoutube: "YouTube에서 보기 ↗",
+    iframeTitle: "Huyền Hannah 베트남어 샘플 수업",
+  },
+  ru: {
+    eyebrow: "ПОСМОТРИТЕ ПЕРЕД ПРИНЯТИЕМ РЕШЕНИЯ",
+    title: "Посмотреть пример урока",
+    watchOnYoutube: "Смотреть на YouTube ↗",
+    iframeTitle: "Пример урока вьетнамского языка с Huyền Hannah",
+  },
+  de: {
+    eyebrow: "SCHAUEN SIE VOR DER ENTSCHEIDUNG REIN",
+    title: "Beispielstunde ansehen",
+    watchOnYoutube: "Auf YouTube ansehen ↗",
+    iframeTitle: "Beispiel-Vietnamesischstunde mit Huyền Hannah",
+  },
+};
+
+export const COURSE_MATERIALS_COPY: Record<LanguageCode, CourseMaterialsCopy> = {
+  en: {
+    videoHeading: "Course materials launch video",
+    iframeTitle: "Xin chào Việt Nam course materials launch video",
+    watchOnYoutube: "Watch on YouTube ↗",
+    selfStudyLink:
+      "How to study on your own with the Xin chào Việt Nam platform ↗",
+    highlights: [
+      {
+        title: "Author: Phạm Thị Hương",
+        description:
+          "The materials were featured in Báo Chính phủ in 2020 and cover everyday communication topics.",
+        linkLabel: "Báo Chính phủ article ↗",
+      },
+      {
+        title: "Textbooks supported by technology",
+        description:
+          "Volume V1 is published by Vietnam National University Press, Hanoi, and connects to online software for listening and practice.",
+        linkLabel: "Book details at FAHASA ↗",
+      },
+      {
+        title: "Third prize in 2021",
+        description:
+          "The materials won an award in a textbook development competition in Vietnam, organised jointly by the Ministry of Education and Training and the Ministry of Foreign Affairs.",
+        linkLabel: "Báo Dân sinh article ↗",
+      },
+    ],
+  },
+  zh: {
+    videoHeading: "教材发布会介绍视频",
+    iframeTitle: "Xin chào Việt Nam 越南语教材发布会视频",
+    watchOnYoutube: "在 YouTube 观看 ↗",
+    selfStudyLink: "如何使用 Xin chào Việt Nam 平台自主学习 ↗",
+    highlights: [
+      {
+        title: "作者：Phạm Thị Hương",
+        description:
+          "这套教材于 2020 年获越南政府新闻网（Báo Chính phủ）报道，内容涵盖日常交流主题。",
+        linkLabel: "Báo Chính phủ 报道 ↗",
+      },
+      {
+        title: "教材结合数字化学习技术",
+        description:
+          "V1 册由河内国家大学出版社出版，并配套在线听力与练习学习软件。",
+        linkLabel: "在 FAHASA 查看书籍详情 ↗",
+      },
+      {
+        title: "2021 年荣获三等奖",
+        description:
+          "该套教材在越南教育与培训部及外交部联合举办的海外越南语教材编写大赛中获奖。",
+        linkLabel: "Báo Dân sinh 报道 ↗",
+      },
+    ],
+  },
+  ja: {
+    videoHeading: "教材発表会の紹介動画",
+    iframeTitle: "Xin chào Việt Nam 教材発表動画",
+    watchOnYoutube: "YouTubeで見る ↗",
+    selfStudyLink: "Xin chào Việt Nam プラットフォームでの自習方法 ↗",
+    highlights: [
+      {
+        title: "著者：Phạm Thị Hương",
+        description:
+          "本教材は 2020 年にベトナム政府広報紙（Báo Chính phủ）で紹介され、日常会話のテーマを網羅しています。",
+        linkLabel: "Báo Chính phủ の記事 ↗",
+      },
+      {
+        title: "テクノロジー対応の教科書",
+        description:
+          "V1 巻はハノイ国家大学出版局から刊行され、リスニングや練習用のオンラインソフトと連携しています。",
+        linkLabel: "FAHASA で書籍詳細を見る ↗",
+      },
+      {
+        title: "2021年 第3位受賞",
+        description:
+          "ベトナム教育訓練省と外務省が共催した在外ベトナム人向け教材開発コンテストで受賞しました。",
+        linkLabel: "Báo Dân sinh の記事 ↗",
+      },
+    ],
+  },
+  fr: {
+    videoHeading: "Vidéo de lancement des supports de cours",
+    iframeTitle: "Vidéo de lancement de la méthode Xin chào Việt Nam",
+    watchOnYoutube: "Regarder sur YouTube ↗",
+    selfStudyLink:
+      "Comment étudier en autonomie sur la plateforme Xin chào Việt Nam ↗",
+    highlights: [
+      {
+        title: "Autrice : Phạm Thị Hương",
+        description:
+          "Ces supports ont été présentés dans Báo Chính phủ en 2020 et couvrent les thèmes de la communication quotidienne.",
+        linkLabel: "Article de Báo Chính phủ ↗",
+      },
+      {
+        title: "Des manuels soutenus par la technologie",
+        description:
+          "Le volume V1 est publié par les Presses de l’Université nationale de Hanoï et relié à un logiciel en ligne d’écoute et d’entraînement.",
+        linkLabel: "Détails du livre sur FAHASA ↗",
+      },
+      {
+        title: "Troisième prix en 2021",
+        description:
+          "La collection a été récompensée lors d’un concours national de manuels organisé conjointement par le ministère de l’Éducation et de la Formation et le ministère des Affaires étrangères.",
+        linkLabel: "Article de Báo Dân sinh ↗",
+      },
+    ],
+  },
+  ko: {
+    videoHeading: "교재 출간 기념 영상",
+    iframeTitle: "Xin chào Việt Nam 교재 소개 영상",
+    watchOnYoutube: "YouTube에서 보기 ↗",
+    selfStudyLink: "Xin chào Việt Nam 플랫폼으로 혼자 공부하는 방법 ↗",
+    highlights: [
+      {
+        title: "저자: Phạm Thị Hương",
+        description:
+          "이 교재는 2020년 베트남 정부 전자신문(Báo Chính phủ)에 소개되었으며 일상 의사소통 주제를 다룹니다.",
+        linkLabel: "Báo Chính phủ 기사 보기 ↗",
+      },
+      {
+        title: "디지털 학습 기술과 결합된 교재",
+        description:
+          "V1 권은 하노이 국립대학교 출판사에서 발행되었으며 듣기 및 연습용 온라인 소프트웨어와 연동됩니다.",
+        linkLabel: "FAHASA 도서 상세 보기 ↗",
+      },
+      {
+        title: "2021년 3등상 수상",
+        description:
+          "베트남 교육훈련부와 외교부가 공동 주최한 해외 베트남어 교재 편찬 대회에서 수상했습니다.",
+        linkLabel: "Báo Dân sinh 기사 보기 ↗",
+      },
+    ],
+  },
+  ru: {
+    videoHeading: "Видео презентации учебных материалов",
+    iframeTitle: "Видео презентации курса Xin chào Việt Nam",
+    watchOnYoutube: "Смотреть на YouTube ↗",
+    selfStudyLink:
+      "Как самостоятельно заниматься на платформе Xin chào Việt Nam ↗",
+    highlights: [
+      {
+        title: "Автор: Phạm Thị Hương",
+        description:
+          "Материалы были представлены в издании Báo Chính phủ в 2020 году и охватывают темы повседневного общения.",
+        linkLabel: "Статья в Báo Chính phủ ↗",
+      },
+      {
+        title: "Учебники с цифровой поддержкой",
+        description:
+          "Том V1 выпущен издательством Ханойского государственного университета и связан с онлайн-платформой для аудирования и практики.",
+        linkLabel: "Страница книги на FAHASA ↗",
+      },
+      {
+        title: "Третья премия в 2021 году",
+        description:
+          "Пособие получило награду на конкурсе учебных материалов Вьетнама, организованном совместно Министерством образования и подготовки кадров и Министерством иностранных дел.",
+        linkLabel: "Статья в Báo Dân sinh ↗",
+      },
+    ],
+  },
+  de: {
+    videoHeading: "Einführungsvideo zu den Kursmaterialien",
+    iframeTitle: "Vorstellung der Lehrbücher Xin chào Việt Nam",
+    watchOnYoutube: "Auf YouTube ansehen ↗",
+    selfStudyLink:
+      "So lernen Sie selbstständig mit der Plattform Xin chào Việt Nam ↗",
+    highlights: [
+      {
+        title: "Autorin: Phạm Thị Hương",
+        description:
+          "Die Materialien wurden 2020 in Báo Chính phủ vorgestellt und decken Alltagsthemen ab.",
+        linkLabel: "Artikel in Báo Chính phủ ↗",
+      },
+      {
+        title: "Lehrbücher mit digitaler Unterstützung",
+        description:
+          "Band V1 erschien im Verlag der Vietnam National University, Hanoi, und ist mit Online-Software zum Hören und Üben verknüpft.",
+        linkLabel: "Buchdetails bei FAHASA ↗",
+      },
+      {
+        title: "Dritter Preis 2021",
+        description:
+          "Die Reihe wurde bei einem vietnamesischen Lehrbuchwettbewerb ausgezeichnet, der gemeinsam vom Bildungsministerium und dem Außenministerium organisiert wurde.",
+        linkLabel: "Artikel in Báo Dân sinh ↗",
+      },
+    ],
+  },
 };
 
 export const SUPPORT_COPY: Record<LanguageCode, string[]> = {
@@ -1857,18 +2177,4 @@ export const SUPPORT_COPY: Record<LanguageCode, string[]> = {
   ],
 };
 
-export function formatEarlyEnrolmentBadge(
-  language: LanguageCode,
-  pct: number
-): string {
-  const map: Record<LanguageCode, string> = {
-    en: `Save ${pct}% with early-enrolment tuition.`,
-    zh: `早报名优惠 · 节省 ${pct}%`,
-    ja: `早期申込割引 · ${pct}% OFF`,
-    fr: `Économisez ${pct} % en préinscription`,
-    ko: `조기 등록 요금 · ${pct}% 할인`,
-    ru: `Скидка ${pct}% при ранней записи`,
-    de: `${pct} % Frühbucherrabatt`,
-  };
-  return map[language] || map.en;
-}
+

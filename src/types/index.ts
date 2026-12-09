@@ -80,12 +80,44 @@ export interface CoursePhaseInfo {
   levels: [CourseLevelInfo, CourseLevelInfo];
 }
 
-// Bảng học phí ưu đãi đăng ký sớm
-export interface TuitionRateCard {
+// Các hình thức học (không công bố học phí công khai)
+export interface LessonFormatOption {
+  indexLabel: string;
   title: string;
-  earlyRateUsd: number;
-  regularRateUsd: number;
-  unitLabel: string;
-  discountPercent: number;
+  description: string;
+}
+
+export interface TuitionInquiryCopy {
+  summary: string;
+  feesLabel: string;
+  bookTrial: string;
+  freeTag: string;
+  messageMessenger: string;
+  optionDescriptions: [string, string, string];
+}
+
+export interface SampleLessonCopy {
+  eyebrow: string;
+  title: string;
+  watchOnYoutube: string;
+  iframeTitle: string;
+}
+
+export interface CourseMaterialsHighlight {
+  title: string;
+  description: string;
+  linkLabel: string;
+}
+
+export interface CourseMaterialsCopy {
+  videoHeading: string;
+  iframeTitle: string;
+  watchOnYoutube: string;
+  selfStudyLink: string;
+  highlights: [
+    CourseMaterialsHighlight,
+    CourseMaterialsHighlight,
+    CourseMaterialsHighlight,
+  ];
 }
 

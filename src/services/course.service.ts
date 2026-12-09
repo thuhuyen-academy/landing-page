@@ -1,10 +1,14 @@
-// Dịch vụ truy xuất dữ liệu lộ trình học V1–V6 và bảng học phí ưu đãi đăng ký sớm
-import { LEVEL_HOURS, PAGE_COPY } from "@/lib/i18n/translations";
+// Dịch vụ truy xuất dữ liệu lộ trình học V1–V6 và các hình thức học
+import {
+  LEVEL_HOURS,
+  PAGE_COPY,
+  TUITION_INQUIRY_COPY,
+} from "@/lib/i18n/translations";
 import type {
   CourseLevelInfo,
   CoursePhaseInfo,
   LanguageCode,
-  TuitionRateCard,
+  LessonFormatOption,
 } from "@/types";
 
 // Lấy danh sách 6 cấp độ tiếng Việt (V1–V6) theo ngôn ngữ đang chọn
@@ -46,21 +50,29 @@ export function getCoursePhases(language: LanguageCode): CoursePhaseInfo[] {
   ];
 }
 
-// Lấy 3 gói học phí kèm phần trăm giảm giá đăng ký sớm
-export function getTuitionRates(language: LanguageCode): TuitionRateCard[] {
+// Lấy 3 hình thức học (trực tuyến 1-1, trực tiếp tại Đà Nẵng 1-1, nhóm nhỏ tối đa 4 học viên)
+export function getLessonFormats(
+  language: LanguageCode
+): LessonFormatOption[] {
   const t = PAGE_COPY[language]?.tuition || PAGE_COPY.en.tuition;
-  const rawRates: Array<[string, number, number, string]> = [
-    [t[3], 12.9, 25, t[6]],
-    [t[4], 15.5, 30, t[6]],
-    [t[5], 8, 15, t[7]],
-  ];
+  const inquiry = TUITION_INQUIRY_COPY[language] || TUITION_INQUIRY_COPY.en;
 
-  return rawRates.map(([title, earlyRateUsd, regularRateUsd, unitLabel]) => ({
-    title,
-    earlyRateUsd,
-    regularRateUsd,
-    unitLabel,
-    discountPercent: Math.round((1 - earlyRateUsd / regularRateUsd) * 100),
-  }));
+  return [
+    {
+      indexLabel: "01",
+      title: t[3],
+      description: inquiry.optionDescriptions[0],
+    },
+    {
+      indexLabel: "02",
+      title: t[4],
+      description: inquiry.optionDescriptions[1],
+    },
+    {
+      indexLabel: "03",
+      title: t[5],
+      description: inquiry.optionDescriptions[2],
+    },
+  ];
 }
 

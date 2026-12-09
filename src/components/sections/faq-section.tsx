@@ -1,4 +1,4 @@
-// Phần 09: Câu hỏi thường gặp (Section 09 FAQ)
+// Phần 10: Câu hỏi thường gặp (Section 10 FAQ)
 import { PAGE_COPY } from "@/lib/i18n/translations";
 import type { LanguageCode } from "@/types";
 
@@ -14,7 +14,7 @@ export function FaqSection({ language }: FaqSectionProps) {
     <section className="section faq" id="faq">
       <div className="wrap faq-grid">
         <div>
-          <span className="step-number">09</span>
+          <span className="step-number">10</span>
           <div className="head">
             <div className="eyebrow">{q[0]}</div>
             <h2>{q[1]}</h2>

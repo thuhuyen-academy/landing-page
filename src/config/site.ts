@@ -20,6 +20,16 @@ export const siteConfig = {
     lmsUrl: "https://lms.xinchaovietnam.education/learning",
     lmsGuideDocx: "/documents/LMS_Vietnamese_Learning_Guide_EN.docx",
     cefrPdfUrl: "/documents/CEFR_Vietnamese_6_Levels.pdf",
+    sampleLessonWatchUrl: "https://www.youtube.com/watch?v=lyouc4fzcj8&t=884s",
+    sampleLessonEmbedUrl: "https://www.youtube.com/embed/lyouc4fzcj8?start=884&rel=0",
+    materialsLaunchWatchUrl: "https://www.youtube.com/watch?v=2uaG8Q37dOg",
+    materialsLaunchEmbedUrl: "https://www.youtube.com/embed/2uaG8Q37dOg?rel=0",
+    baoChinhPhuArticleUrl:
+      "https://baochinhphu.vn/gioi-thieu-bo-hoc-lieu-cho-nguoi-o-nuoc-ngoai-muon-hoc-tieng-viet-102274515.htm",
+    fahasaBookUrl:
+      "https://www.fahasa.com/sach-tieng-viet-xin-chao-viet-nam-v1.html",
+    danSinhArticleUrl:
+      "https://dansinh.dantri.com.vn/dien-dan-dan-sinh/trao-giai-cuoc-thi-bien-soan-sach-tai-lieu-day-va-hoc-tieng-viet-cho-nguoi-viet-nam-o-nuoc-ngoai-20211226073409000.htm",
     googleSheetsWebhookUrl:
       process.env.NEXT_PUBLIC_GOOGLE_SHEETS_WEBHOOK_URL ||
       "https://script.google.com/macros/s/AKfycbwCxEX1l2Ay_6BpE85S1Ir6Vt0nwVdNwvsZfXnmwoqzpO_9Grq7CS8R7daeR4yqv1if/exec",

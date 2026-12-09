@@ -1,4 +1,4 @@
-// Trang chủ Landing Page giới thiệu khóa học tiếng Việt cùng cô Huyền Hannah (Sections 01–10)
+// Trang chủ Landing Page giới thiệu khóa học tiếng Việt cùng cô Huyền Hannah (Sections 01–11)
 "use client";
 
 import { Suspense, useEffect, useState } from "react";
@@ -14,6 +14,7 @@ import { MethodAndBenefitsSection } from "@/components/sections/method-section";
 import { PainSection } from "@/components/sections/pain-section";
 import { ProofSection } from "@/components/sections/proof-section";
 import { RegisterSection } from "@/components/sections/register-section";
+import { SampleLessonSection } from "@/components/sections/sample-lesson-section";
 import { LANG_CODES, PAGE_COPY } from "@/lib/i18n/translations";
 import type { LanguageCode } from "@/types";
 
@@ -58,6 +59,7 @@ function LandingPageContent() {
         <MethodAndBenefitsSection language={language} />
         <ProofSection language={language} />
         <GiftsAndTuitionSection language={language} />
+        <SampleLessonSection language={language} />
         <FaqSection language={language} />
         <RegisterSection language={language} />
       </main>
